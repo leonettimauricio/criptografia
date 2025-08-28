@@ -1,0 +1,28 @@
+{
+  "name": "crypto-library",
+  "version": "1.0.0",
+  "description": "A comprehensive cryptographic library for JavaScript",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "start": "node main.js"
+  },
+  "keywords": [
+    "cryptography",
+    "encryption",
+    "hash",
+    "aes",
+    "rsa",
+    "security"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1"
+  }
+}
